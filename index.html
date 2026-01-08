@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Balloon - Time Attack!</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start-screen" class="overlay">
+    <div class="modal-content">
+        <h1>Math Balloon<br>Time Attack!</h1>
+        <p>คุณมีเวลา 5 วินาทีต่อ 1 ข้อ</p>
+        <button id="start-btn" class="game-btn">เริ่มเกม!</button>
+    </div>
+</div>
+
+<div id="game-over-screen" class="overlay" style="display: none;">
+    <div class="modal-content">
+        <h1>GAME OVER!</h1>
+        <p>คะแนนของคุณ: <span id="final-score">0</span></p>
+        <p class="new-high-score" id="new-high-score-msg" style="display: none;">🎉 ทำลายสถิติใหม่! 🎉</p>
+        <button id="restart-btn" class="game-btn">เล่นอีกครั้ง</button>
+    </div>
+</div>
+
+<div id="game-container">
+    <div id="hud">
+        <div class="stat-group">
+            <div class="stat">HP: <span id="hp">❤️❤️❤️</span></div>
+            <div class="stat">SCORE: <span id="score">0</span></div>
+        </div>
+        <div class="high-score-container">
+            HIGH SCORE: <span id="high-score">0</span>
+        </div>
+    </div>
+
+    <div id="timer-container">
+        <div id="timer-bar"></div>
+    </div>
+
+    <div id="question-area">
+        <div id="question-text">พร้อมไหม?</div>
+    </div>
+
+    <div id="play-area"></div>
+
+    <footer>Developed by Yutthana Pumamob</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
